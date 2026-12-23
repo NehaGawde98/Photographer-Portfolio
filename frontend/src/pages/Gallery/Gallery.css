@@ -1,0 +1,537 @@
+.gallery {
+  padding: 60px 40px 45px;
+  background: #f7f3ee;
+  min-height: 100vh;
+}
+
+.g1 {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* ---------------- */
+/* Header */
+/* ---------------- */
+
+.port {
+  text-align: center;
+  font-size: 10px;
+  letter-spacing: 5px;
+  color: #9a9288;
+  margin-bottom: 18px;
+ 
+  font-family: sans-serif;
+}
+
+.gallery h1 {
+  text-align: center;
+  font-size: 48px;
+  
+  color: #1c1c1c;
+  margin-bottom: 60px;
+  
+  font-family: sans-serif;
+}
+
+/* ---------------- */
+/* Filters */
+/* ---------------- */
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 60px;
+}
+
+.filters button {
+  padding: 12px 28px;
+  border-radius: 50px;
+  border: 1px solid #ddd;
+  background: white;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.filters button:hover {
+  border-color: #b89c6d;
+  color: #b89c6d;
+}
+
+.filters button.active {
+  background: #1c1c1c;
+  color: white;
+  border-color: #1c1c1c;
+}
+
+/* ---------------- */
+/* Masonry */
+/* ---------------- */
+
+.masonry {
+  columns: 3;
+  column-gap: 24px;
+}
+
+@media (max-width: 992px) {
+  .masonry {
+    columns: 2;
+  }
+}
+
+@media (max-width: 768px) {
+  .masonry {
+    columns: 1;
+  }
+}
+
+/* ---------------- */
+/* Cards */
+/* ---------------- */
+
+.card {
+  position: relative;
+  margin-bottom: 24px;
+  break-inside: avoid;
+  overflow: hidden;
+  border-radius: 18px;
+  background: white;
+  box-shadow:
+    0 12px 35px rgba(0,0,0,0.08);
+  cursor: pointer;
+}
+
+/* Image container */
+
+.imgwrap {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  transition:
+    transform 0.7s ease,
+    filter 0.7s ease;
+}
+
+.card:hover .card-image {
+  transform: scale(1.08);
+  filter: brightness(0.85);
+}
+
+/* ---------------- */
+/* Luxury Overlay */
+/* ---------------- */
+
+.overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      to top,
+      rgba(0,0,0,0.8),
+      rgba(0,0,0,0.25),
+      transparent
+    );
+
+  opacity: 0;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+
+  transition: 0.4s ease;
+
+  padding: 30px;
+}
+
+.card:hover .overlay {
+  opacity: 1;
+}
+
+.overlay-content {
+  color: white;
+  text-align: left;
+}
+
+.overlay-content h3 {
+  font-size: 28px;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.overlay-content p {
+  opacity: 0.85;
+  margin-bottom: 12px;
+}
+
+.overlay-content span {
+  color: #b89c6d;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+/* ---------------- */
+/* Lightbox */
+/* ---------------- */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  background: rgba(0,0,0,0.95);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  backdrop-filter: blur(10px);
+}
+
+.lightbox-content {
+  position: relative;
+  max-width: 90%;
+  max-height: 90%;
+}
+
+.lightbox-content img {
+  max-width: 100%;
+  max-height: 80vh;
+  border-radius: 12px;
+  display: block;
+}
+
+.close-btn {
+  position: absolute;
+  right: -10px;
+  top: -50px;
+
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 32px;
+  cursor: pointer;
+}
+
+.lightbox-info {
+  text-align: center;
+  margin-top: 20px;
+  color: white;
+}
+
+.lightbox-info h2 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.lightbox-info p {
+  color: #b89c6d;
+}
+
+.card-info {
+  padding: 22px;
+}
+
+.card-info h3 {
+  margin: 0;
+  font-size: 20px;
+  color: #1c1c1c;
+}
+
+.card-info span {
+  color: #b89c6d;
+  font-size: 14px;
+}
+
+/* =============================== */
+/* GALLERY INTRODUCTION */
+/* =============================== */
+
+.gallery-description {
+  text-align: center;
+  font-size: 15px;
+  line-height: 1.9;
+  color: #8b8176;
+  margin-top: -65px;
+  
+  font-family: Georgia, serif;
+}
+
+
+/* =============================== */
+/* SKETCHBOOK SECTION */
+/* =============================== */
+
+.sketchbook-section {
+  padding: 40px 0 100px;
+  text-align: center;
+  position: relative;
+}
+
+.sketchbook-heading {
+  margin-bottom: 60px;
+}
+
+.sketchbook-heading span,
+.collection-heading span {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #a99b87;
+}
+
+.sketchbook-heading h2,
+.collection-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 38px;
+  font-weight: 400;
+  color: #29251f;
+  margin: 18px 0;
+}
+
+.sketchbook-heading p {
+  font-family: Georgia, serif;
+  font-size: 15px;
+  color: #8b8176;
+  line-height: 1.8;
+}
+
+
+/* =============================== */
+/* BOOK CONTAINER */
+/* =============================== */
+
+.book-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 1450px;
+  margin: 0 auto;
+}
+
+.flipbook-wrapper {
+  width: 100%;
+  max-width: 1100px;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  perspective: 1800px;
+  overflow: visible
+}
+
+.photography-book {
+  box-shadow:
+    0 25px 50px rgba(0, 0, 0, 0.12),
+    0 8px 15px rgba(0, 0, 0, 0.05);
+}
+
+
+/* =============================== */
+/* BOOK PAGES */
+/* =============================== */
+
+.book-page {
+  background: #fdfaf5;
+  border: 1px solid #e8dfd2;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.book-page-inner {
+  width: 100%;
+  height: 100%;
+  padding: 22px;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #fffdf9 0%,
+      #f4eee5 100%
+    );
+}
+
+.book-image {
+  width: 100%;
+  height: 75%;
+  object-fit: contain;
+  border-radius: 3px;
+  cursor: zoom-in;
+
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.book-caption {
+  margin-top: 18px;
+  text-align: center;
+}
+
+.book-caption h3 {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: 400;
+  color: #29251f;
+  margin-bottom: 6px;
+}
+
+.book-caption p {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #a99b87;
+}
+
+
+/* =============================== */
+/* PAGE NAVIGATION */
+/* =============================== */
+
+.book-arrow {
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+
+  border-radius: 50%;
+  border: 1px solid #d8c8ae;
+
+  background: transparent;
+  color: #8b7355;
+
+  font-size: 24px;
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: all 0.3s ease;
+}
+
+.book-arrow:hover {
+  background: #b89c6d;
+  color: white;
+  border-color: #b89c6d;
+  transform: scale(1.08);
+}
+
+.book-page-indicator {
+  margin-top: 15px;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #a99b87;
+}
+
+.book-hint {
+  margin-top: 2px;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 13px;
+  color: #a99b87;
+}
+
+
+/* =============================== */
+/* COMPLETE COLLECTION */
+/* =============================== */
+
+.complete-gallery {
+  padding-top: 70px;
+  border-top: 1px solid #e8dfd2;
+}
+
+.collection-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+
+/* =============================== */
+/* RESPONSIVE DESIGN */
+/* =============================== */
+
+@media (max-width: 768px) {
+
+  .gallery {
+    padding: 90px 20px;
+  }
+
+  .gallery h1 {
+    font-size: 38px;
+  }
+
+  .sketchbook-heading h2,
+  .collection-heading h2 {
+    font-size: 30px;
+  }
+
+  .book-container {
+    gap: 10px;
+  }
+
+  .book-arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 18px;
+  }
+
+  .book-page-inner {
+    padding: 12px;
+  }
+
+  .book-caption h3 {
+    font-size: 15px;
+  }
+
+  .book-caption p {
+    font-size: 10px;
+  }
+
+  .sketchbook-section {
+    padding-bottom: 40px;
+    padding-top: 40px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .book-arrow {
+    transition: none;
+  }
+}
+
+.book-arrow:disabled {
+  opacity: 0.25;
+  cursor: not-allowed;
+
+  background: transparent;
+  color: #aaa;
+
+  border-color: #ddd;
+
+  transform: none;
+  pointer-events: none;
+}
+
+.book-arrow:disabled:hover {
+  background: transparent;
+  color: #aaa;
+  transform: none;
+}

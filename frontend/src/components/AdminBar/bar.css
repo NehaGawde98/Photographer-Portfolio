@@ -1,0 +1,13 @@
+.sidebar {
+  width: 250px;
+  background: #111;
+  color: white;
+  padding: 30px;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  margin-top: 15px;
+}
