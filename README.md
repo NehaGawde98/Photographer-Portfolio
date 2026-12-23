@@ -12,10 +12,10 @@ Animation Layer: CSS3 animations and React Hooks for interactive visual effects.
 Backend Layer: Node.js and Express.js for server-side functionality.
 Database Layer: MongoDB for persistent data storage.
 
-3. KEY FEATURES \
+3. KEY FEATURES 
 * Role-Based Access: Supports two user roles:\
-        >>  Normal User: Can explore Home, Bio, Blogs, and Gallery pages.\
-        >>  Admin User: Can add, edit, and delete Blog posts and update Bio information.
+        >>Normal User: Can explore Home, Bio, Blogs, and Gallery pages.\
+        >>Admin User: Can add, edit, and delete Blog posts and update Bio information.
 * Admin Content Management: CRUD operations for blogs and editing functionality for Bio/Blogs content.
 * Interactive Homepage: Vintage camera with cursor-based parallax movement and animated film roll.
 * Animated Sketchbook: Interactive photography album with realistic page-turning effects and navigation controls.
