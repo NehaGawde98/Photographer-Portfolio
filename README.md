@@ -6,7 +6,7 @@ Frontend: React.js, Vite, HTML5, CSS3 \
 Backend: Node.js, Express.js \
 Database: MongoDB
 
-2. ARCHITECTURE \
+2. ARCHITECTURE 
 * UI Layer: React-based responsive interface with Home, Gallery, Bio, Blog, and Contact pages.
 * Animation Layer: CSS3 animations and React Hooks for interactive visual effects.
 * Backend Layer: Node.js and Express.js for server-side functionality.
